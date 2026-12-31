@@ -4,7 +4,7 @@
 
 <a href="https://pranay-shakya.vercel.app/"><img src="assets/btn-portfolio.png" height="50" alt="Play my portfolio" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/pranay-shakya-bb9953373/"><img src="assets/btn-linkedin.png" height="50" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:shakyapranay7@gmail.com"><img src="assets/btn-email.png" height="50" alt="Email me" /></a>
+<a href="https://pranay-shakya.vercel.app/#contact"><img src="assets/btn-message.png" height="50" alt="Message me" /></a>
 
 </div>
 
@@ -56,4 +56,10 @@ I'm a software engineer in Kathmandu, Nepal. At work I build **remittance and ba
   <img src="https://raw.githubusercontent.com/Pranay0702/Pranay0702/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man eating my GitHub contribution graph" />
 </picture>
 
-<a href="mailto:shakyapranay7@gmail.com"><img src="assets/campfire.svg" width="100%" alt="Let's build something. Pull up a seat by the fire and say hello." /></a>
+<a href="https://pranay-shakya.vercel.app/#contact"><img src="assets/campfire.svg" width="100%" alt="Let's build something. Pull up a seat by the fire and say hello." /></a>
+
+<div align="center">
+
+Or write to **shakyapranay7@gmail.com**
+
+</div>
