@@ -1,189 +1,49 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1200,100:EF9F27&height=280&section=header&text=PRANAY%20SHAKYA&fontSize=52&fontColor=EF9F27&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%2F%20FULL-STACK%20DEVELOPER&descColor=1D9E75&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1200,100:EF9F27&height=240&section=header&text=PRANAY%20SHAKYA&fontSize=52&fontColor=EF9F27&fontAlignY=40&desc=SOFTWARE%20ENGINEER&descColor=1D9E75&descSize=16&descAlignY=60" width="100%" alt="Pranay Shakya, Software Engineer" />
 
-<br/>
+**Remittance and banking backends · Java, Spring Boot, React · Kathmandu, Nepal**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=16&pause=1200&color=EF9F27&center=true&vCenter=true&width=680&lines=MERN+STACK+%7C+SPRING+BOOT+%7C+JAVA+%7C+PYTHON;FULL-STACK+ENGINEER+BASED+IN+KATHMANDU%2C+NEPAL;INTERN+%E2%86%92+FULL-TIME+IN+UNDER+3+MONTHS;BUILDING+SCALABLE+%26+IMPACTFUL+WEB+SOLUTIONS;OPEN+TO+COLLABORATE+ON+GREAT+PROJECTS)](https://git.io/typing-svg)
-
-<br/>
-
-![](https://img.shields.io/badge/-FULL--STACK_ENGINEER-EF9F27?style=flat-square&labelColor=0d0d0d&color=EF9F27)
-![](https://img.shields.io/badge/-KATHMANDU%2C_NEPAL-1D9E75?style=flat-square&labelColor=0d0d0d&color=1D9E75)
-![](https://img.shields.io/badge/-1%2B_YEAR_EXPERIENCE-EF9F27?style=flat-square&labelColor=0d0d0d&color=EF9F27)
-![](https://img.shields.io/badge/-OPEN_TO_COLLABORATE-1D9E75?style=flat-square&labelColor=0d0d0d&color=1D9E75)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranay-shakya-bb9953373/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shakyapranay7@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_pranay.shakya_/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/pranay.shakya.10/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Pranay0702&color=EF9F27&style=flat-square&label=PROFILE+VIEWS)
+[![Portfolio](https://img.shields.io/badge/Portfolio-EF9F27?style=for-the-badge)](https://pranay-shakya.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pranay-shakya-bb9953373/)
+[![Email](https://img.shields.io/badge/Email-1D9E75?style=for-the-badge)](mailto:shakyapranay7@gmail.com)
 
 </div>
-
----
 
 ## `> whoami`
 
-```
-     ┌──────────────────────────────────────────────────────────────────┐
-     │                                                                  │
-     │   NAME      ›  Pranay Shakya                                     │
-     │   ROLE      ›  Software Engineer                                 │
-     │   JOURNEY   ›  Intern (3 months) ->  Full-Time Engineer          │
-     │   LOCATION  ›  Kathmandu, Nepal                                  │
-     │   STACK     ›  MERN  |  Spring Boot  |  Java  |  .NET  |  KMP    │
-     │   DATABASE  ›  PostgreSQL  |  MySQL  |  MongoDB                  │
-     │   STATUS    ›  Building  ·  Learning  ·  Growing                 │
-     │                                                                  │
-     └──────────────────────────────────────────────────────────────────┘
-```
+I build complete products, from the database and API to the interface people use. My [portfolio](https://pranay-shakya.vercel.app/) is an 8-bit night world with four playable games at the bottom.
 
----
+**Banking and remittance work** (private code)
+
+- Built the entire receive-remittance backend for a major commercial bank in Nepal
+- Worked on remittance integrations with other leading banks in Nepal
+- Worked on account checks that verify the holder's name and account number using ISO messaging
 
 ## `> ls ./projects`
 
-<br/>
-
-| Project | Stack | Status | Link |
+| Project | What it is | Built with | Links |
 |---|---|---|---|
-| **RentHub** | Spring Boot · React · Bootstrap · PostgreSQL | ![](https://img.shields.io/badge/ACTIVE-1D9E75?style=flat-square&labelColor=0d0d0d) | — |
-| **VehicleX** | .NET · HTML · CSS · JS · PostgreSQL | ![](https://img.shields.io/badge/ACTIVE-1D9E75?style=flat-square&labelColor=0d0d0d) | — |
-| **Proxima** | TypeScript · Node.js · MongoDB · React | ![](https://img.shields.io/badge/COMPLETE-EF9F27?style=flat-square&labelColor=0d0d0d) | [repo](https://github.com/Pranay0702/Proxima) |
-| **MovieHeram** | Java · JSP · Spring Boot | ![](https://img.shields.io/badge/COLLAB-888780?style=flat-square&labelColor=0d0d0d) | [repo](https://github.com/Pranay0702/MovieHeram) |
+| **RentHub** | Student rental platform for Nepal: map search, 360° tours, bookings, leases and rent through eSewa and Khalti | Java, Spring Boot, React, PostgreSQL | [Backend](https://github.com/Pranay0702/RentHub-backend) · [Frontend](https://github.com/Pranay0702/Renthub-frontend) |
+| **Pasal** | 3D bag shop with AR, an AI shopping helper and live order tracking | React, Three.js, ASP.NET Core, PostgreSQL | [Code](https://github.com/Pranay0702/Pasal) |
+| **Proxima** | Professional network with posts, live chat and a jobs board | TypeScript, React, Node.js, MongoDB | [Code](https://github.com/Pranay0702/Proxima) |
+| **NAFLD Mortality Prediction** | Machine learning on a study of 17,549 people, with survival analysis | Python, scikit-learn, XGBoost | [Demo](https://nafld-mortality-prediction.streamlit.app/) · [Code](https://github.com/Pranay0702/nafld-mortality-prediction) |
+| **EchoLog** | Private, offline journal app with encryption | .NET MAUI, Blazor, SQLite | [Code](https://github.com/Pranay0702/EchoLog) |
+| **VehicleX** | Vehicle parts sales and inventory system, built by a team of five | ASP.NET Core, PostgreSQL, JavaScript | [Backend](https://github.com/Pranay0702/VehicleX-Backend) · [Frontend](https://github.com/Pranay0702/VehicleX-Frontend) |
 
----
+## `> cat ./skills`
 
-## `> cat ./skills.json`
-
-<div align="center">
-
-<br/>
-
-**— LANGUAGES —**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-<br/>
-
-**— FRAMEWORKS & PLATFORMS —**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![KMP](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-<br/>
-
-**— DATABASES —**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-<br/>
-
-**— BUILD & TOOLS —**
-
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-
-</div>
-
----
-
-## `> git log --stat`
+| | |
+|---|---|
+| **Main stack** | Java, Spring Boot, React, PostgreSQL |
+| **Also use** | Kotlin, JavaScript, TypeScript, Python, C# |
+| **Frameworks** | Node.js, Express, ASP.NET Core, .NET MAUI, Kotlin Multiplatform, Tailwind CSS |
+| **Databases** | MySQL, MongoDB, SQLite |
+| **Tools** | Git, Maven, Postman, pgAdmin, PuTTY, WinSCP, Remote Desktop |
+| **Learning** | Spring Boot microservices, system design, cloud deployment |
 
 <div align="center">
 
-<br/>
-
-<img height="180em" src="https://github-readme-stats-lilac-seven-59.vercel.app/api?username=Pranay0702&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&theme=dark&bg_color=0d0d0d&title_color=EF9F27&icon_color=1D9E75&text_color=d4a84b&border_color=EF9F27"/>
-<img height="180em" src="https://github-readme-stats-lilac-seven-59.vercel.app/api/top-langs/?username=Pranay0702&layout=compact&langs_count=8&hide_border=false&theme=dark&bg_color=0d0d0d&title_color=EF9F27&text_color=d4a84b&border_color=EF9F27&hide=jupyter%20notebook,assembly,html,css,ruby,objective-c%2B%2B,aidl&count_private=true"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=Pranay0702&theme=dark&background=0d0d0d&ring=EF9F27&fire=EF9F27&currStreakLabel=EF9F27&sideLabels=1D9E75&dates=888780&border=EF9F27&stroke=EF9F27&hide_border=false" width="56%"/>
-
-</div>
-
----
-
-## `> cat ./activity.log`
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranay0702&bg_color=0d0d0d&color=EF9F27&line=1D9E75&point=EF9F27&area=true&hide_border=false&border_color=EF9F27&custom_title=Pranay%27s%20Contribution%20Graph" width="97%"/>
-</div>
-
----
-
-## `> cat ./contribution-snake.svg`
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Pranay0702/Pranay0702/output/pacman-contribution-graph.svg" width="97%"/>
-</div>
-
----
-
-## `> tail -f ./focus.log`
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║  ACTIVE  ›  Deepening Spring Boot microservices architecture ║
-║  ACTIVE  ›  Building personal portfolio website              ║
-║  ACTIVE  ›  Strengthening TypeScript & system design skills  ║
-║  ACTIVE  ›  Exploring KMP for cross-platform mobile dev      ║
-║  ACTIVE  ›  Exploring cloud deployment (AWS / Railway)       ║
-║  OPEN    ›  Available to collaborate on impactful projects   ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
----
-
-## `> open ./contact`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranay-shakya-bb9953373/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shakyapranay7@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_pranay.shakya_/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/pranay.shakya.10/)
-
-</div>
-
----
-
-<div align="center">
-
-```
- ┌────────────────────────────────────────────────────────────────┐
- │  "First, solve the problem. Then, write the code."             │
- │                                          — John Johnson        │
- └────────────────────────────────────────────────────────────────┘
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF9F27,100:0d0d0d&height=120&section=footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/Pranay0702/Pranay0702/output/pacman-contribution-graph.svg" width="97%" alt="Pac-Man eating my GitHub contribution graph" />
 
 </div>
