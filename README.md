@@ -1,49 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1200,100:EF9F27&height=240&section=header&text=PRANAY%20SHAKYA&fontSize=52&fontColor=EF9F27&fontAlignY=40&desc=SOFTWARE%20ENGINEER&descColor=1D9E75&descSize=16&descAlignY=60" width="100%" alt="Pranay Shakya, Software Engineer" />
+<a href="https://pranay-shakya.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Pranay Shakya, Software Engineer. I build the systems that move money. An animated 8-bit night over Kathmandu, with the Boudhanath stupa." /></a>
 
-**Remittance and banking backends · Java, Spring Boot, React · Kathmandu, Nepal**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-EF9F27?style=for-the-badge)](https://pranay-shakya.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pranay-shakya-bb9953373/)
-[![Email](https://img.shields.io/badge/Email-1D9E75?style=for-the-badge)](mailto:shakyapranay7@gmail.com)
+<a href="https://pranay-shakya.vercel.app/"><img src="assets/btn-portfolio.png" height="50" alt="Play my portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/pranay-shakya-bb9953373/"><img src="assets/btn-linkedin.png" height="50" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:shakyapranay7@gmail.com"><img src="assets/btn-email.png" height="50" alt="Email me" /></a>
 
 </div>
 
 ## `> whoami`
 
-I build complete products, from the database and API to the interface people use. My [portfolio](https://pranay-shakya.vercel.app/) is an 8-bit night world with four playable games at the bottom.
+I'm a software engineer in Kathmandu, Nepal. At work I build **remittance and banking backends** with Java and Spring Boot. Outside work I build complete products, from the database to the screen, and [a portfolio with four playable games at the bottom](https://pranay-shakya.vercel.app/).
 
-**Banking and remittance work** (private code)
+## `> cat ./day-job`
 
-- Built the entire receive-remittance backend for a major commercial bank in Nepal
+<img src="assets/remittance.svg" width="100%" alt="A remittance arrives, my backend takes over, the name and account are checked, and the bank receives it." />
+
+- **Built the entire receive-remittance backend** for a major commercial bank in Nepal
 - Worked on remittance integrations with other leading banks in Nepal
 - Worked on account checks that verify the holder's name and account number using ISO messaging
 
+<sub>The code is private and the picture is simplified.</sub>
+
 ## `> ls ./projects`
 
-| Project | What it is | Built with | Links |
-|---|---|---|---|
-| **RentHub** | Student rental platform for Nepal: map search, 360° tours, bookings, leases and rent through eSewa and Khalti | Java, Spring Boot, React, PostgreSQL | [Backend](https://github.com/Pranay0702/RentHub-backend) · [Frontend](https://github.com/Pranay0702/Renthub-frontend) |
-| **Pasal** | 3D bag shop with AR, an AI shopping helper and live order tracking | React, Three.js, ASP.NET Core, PostgreSQL | [Code](https://github.com/Pranay0702/Pasal) |
-| **Proxima** | Professional network with posts, live chat and a jobs board | TypeScript, React, Node.js, MongoDB | [Code](https://github.com/Pranay0702/Proxima) |
-| **NAFLD Mortality Prediction** | Machine learning on a study of 17,549 people, with survival analysis | Python, scikit-learn, XGBoost | [Demo](https://nafld-mortality-prediction.streamlit.app/) · [Code](https://github.com/Pranay0702/nafld-mortality-prediction) |
-| **EchoLog** | Private, offline journal app with encryption | .NET MAUI, Blazor, SQLite | [Code](https://github.com/Pranay0702/EchoLog) |
-| **VehicleX** | Vehicle parts sales and inventory system, built by a team of five | ASP.NET Core, PostgreSQL, JavaScript | [Backend](https://github.com/Pranay0702/VehicleX-Backend) · [Frontend](https://github.com/Pranay0702/VehicleX-Frontend) |
+<a href="https://github.com/Pranay0702/RentHub-backend"><img src="assets/renthub.png" width="100%" alt="RentHub: student renting in Nepal, with map search, 360° tours, booking, leases and rent through eSewa or Khalti. Java 21, Spring Boot, React, PostgreSQL." /></a>
 
-## `> cat ./skills`
+**RentHub** · 113 API endpoints, 28 tables, 85 unit tests · [Backend](https://github.com/Pranay0702/RentHub-backend) · [Frontend](https://github.com/Pranay0702/Renthub-frontend)
 
-| | |
-|---|---|
-| **Main stack** | Java, Spring Boot, React, PostgreSQL |
-| **Also use** | Kotlin, JavaScript, TypeScript, Python, C# |
-| **Frameworks** | Node.js, Express, ASP.NET Core, .NET MAUI, Kotlin Multiplatform, Tailwind CSS |
-| **Databases** | MySQL, MongoDB, SQLite |
-| **Tools** | Git, Maven, Postman, pgAdmin, PuTTY, WinSCP, Remote Desktop |
-| **Learning** | Spring Boot microservices, system design, cloud deployment |
+<a href="https://github.com/Pranay0702/Pasal"><img src="assets/pasal.png" width="100%" alt="Pasal: a 3D bag shop with AR and live order tracking. React, Three.js, .NET 10, SignalR." /></a>
+
+**Pasal** · Stock is safe even when many buyers order at once · [Code](https://github.com/Pranay0702/Pasal) · [How it works](https://github.com/Pranay0702/Pasal/blob/HEAD/docs/architecture.md)
+
+<a href="https://github.com/Pranay0702/Proxima"><img src="assets/proxima.png" width="100%" alt="Proxima: a professional network with posts, live chat, notifications and a jobs board. TypeScript, React, Node.js, MongoDB." /></a>
+
+**Proxima** · Typing, seen and online status over Socket.IO · [Code](https://github.com/Pranay0702/Proxima)
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Pranay0702/Pranay0702/output/pacman-contribution-graph.svg" width="97%" alt="Pac-Man eating my GitHub contribution graph" />
+<a href="https://nafld-mortality-prediction.streamlit.app/"><img src="assets/nafld.png" width="400" alt="NAFLD Study: predicts mortality in a study of 17,549 people. Python, XGBoost, Streamlit. Opens the live demo." /></a>
+<a href="https://github.com/Pranay0702/EchoLog"><img src="assets/echolog.png" width="400" alt="EchoLog: a private, offline journal with encrypted entries and photos. .NET MAUI, Blazor, SQLite." /></a>
+<a href="https://github.com/Pranay0702/VehicleX-Backend"><img src="assets/vehiclex.png" width="400" alt="VehicleX: vehicle parts sales and inventory, built by a team of five. .NET 10, PostgreSQL." /></a>
+<a href="https://github.com/Pranay0702/nyc-311-service-requests-analysis"><img src="assets/nyc311.png" width="400" alt="NYC 311: 300,000 city service requests explored and tested with ANOVA and chi-square. Python, pandas, SciPy." /></a>
 
 </div>
+
+## `> cat ./inventory`
+
+<img src="assets/skills.png" width="100%" alt="Main: Java, Spring Boot, React, PostgreSQL. Also: JavaScript, TypeScript, Python, C#, Kotlin, Node.js, ASP.NET Core, .NET MAUI, Tailwind CSS, MySQL, MongoDB, SQLite, PuTTY, WinSCP, Remote Desktop, Git, Maven, Postman, pgAdmin, IntelliJ IDEA." />
+
+## `> ./pacman --eat contributions`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranay0702/Pranay0702/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Pranay0702/Pranay0702/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man eating my GitHub contribution graph" />
+</picture>
+
+<a href="mailto:shakyapranay7@gmail.com"><img src="assets/campfire.svg" width="100%" alt="Let's build something. Pull up a seat by the fire and say hello." /></a>
